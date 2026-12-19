@@ -1,13 +1,13 @@
 # OmniVert
 
 ### Kelompok 2
-Muhammad Maulana 09021282429070
-Muhammad Naufal Azzaky 09021282429073
-Muhammad Fajri Ramadhan 09021282429081
-Muhamad Daffa Restu 09021282429085
-Makayasa Aidil Fathan 09021382429126
-M Ikram Franseda 09021382429139
-M. Rafly Ramadhani Putra Wijaya 09021382429148
+- Muhammad Maulana 09021282429070
+- Muhammad Naufal Azzaky 09021282429073
+- Muhammad Fajri Ramadhan 09021282429081
+- Muhamad Daffa Restu 09021282429085
+- Makayasa Aidil Fathan 09021382429126
+- M Ikram Franseda 09021382429139
+- M. Rafly Ramadhani Putra Wijaya 09021382429148
 
 Aplikasi mobile yang memudahkan untuk mengonversi berbagai satuan dan nilai tukar mata uang dengan kurs terupdate secara instan di dalam satu tempat
 
